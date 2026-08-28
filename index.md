@@ -10,7 +10,7 @@ permalink: /
 
 # Hi, I'm Tassen
 
-Junior Computer Science student at Boise State University specializing in Machine Learning.
+Junior at Boise State University pursuing a B.S. in Computer Science with a Machine Learning emphasis.
 
 I’m interested in software engineering, full-stack development, and machine learning, with experience building production software, real-time web applications, and AI-integrated systems.
 
@@ -27,9 +27,9 @@ I’m interested in software engineering, full-stack development, and machine le
 
 ## Experience Highlights
 
-- **Software Engineering Intern** — Idaho National Laboratory
-- **Teaching Assistant** — Boise State University
-- **AWS Student Builder Campus Leader** — NEXT GEN·TEAM
+- **Software Engineering Intern** - Idaho National Laboratory
+- **Teaching Assistant** - Boise State University
+- **AWS Student Builder Campus Leader** - NEXT GEN·TEAM
 
 ## Hackathons & Organizations
 

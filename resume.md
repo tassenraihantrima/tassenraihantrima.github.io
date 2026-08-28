@@ -7,10 +7,10 @@ layout: page
 
 ## Snapshot
 
-**Education:** B.S. Computer Science, Machine Learning Emphasis — Boise State University  
+**Education:** B.S. Computer Science, Machine Learning Emphasis - Boise State University  
 **Expected Graduation:** May 2028
 
-**Honors:** Dean's List — Highest Honors (Spring 2026); High Honors (Fall 2025)
+**Honors:** Dean's List - Highest Honors (Spring 2026); High Honors (Fall 2025)
 
 **Current Experience:** AWS Student Builder Campus Leader; Teaching Assistant at Boise State University
 

@@ -40,7 +40,7 @@ A full-stack application for managing novels, characters, relationships, and tim
 
 ## Quote Generator Web Application
 
-Interactive quotes application with refresh and explore features.
+Built a responsive quote discovery application that retrieves and displays dynamic content from an external API, with interactive refresh and browsing functionality.
 
 **Stack:** React, TypeScript, Vite, Tailwind CSS, DummyJSON API
 
@@ -50,7 +50,7 @@ Interactive quotes application with refresh and explore features.
 
 ## Scrabble Showdown
 
-Real-time scoring Scrabble-like game developed in Python. Received the Rapid Fire Coder Award.
+Developed a Python-based Scrabble scoring game that calculates word scores, manages player turns, and tracks scores throughout gameplay.
 
 **Stack:** Python, Git, VS Code
 

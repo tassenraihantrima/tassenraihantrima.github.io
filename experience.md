@@ -6,7 +6,7 @@ layout: page
 ## AWS Student Builder Campus Leader
 
 **NEXT GEN·TEAM (Amazon Web Services Program)**  
-*Aug 2026 – Present | Boise, Idaho*
+*Aug 2026 - Present | Boise, Idaho*
 
 - Deliver presentations, live demos, and campus outreach events introducing students to AWS Builder Center resources, cloud technologies, and educational opportunities.
 - Coordinate tabling, classroom outreach, and social media initiatives while tracking engagement and completing weekly program activity reports.
@@ -16,17 +16,29 @@ layout: page
 ## Teaching Assistant
 
 **Boise State University**  
-*Aug 2026 – Present | Boise, Idaho*
+*Aug 2026 - Present | Boise, Idaho*
 
-- Grade assignments and provide feedback for Discrete Mathematics and Introduction to Engineering.
-- Support students through office hours and course activities while collaborating with instructors on grading.
+- Grade assignments and provide detailed feedback for Discrete Mathematics (MATH 189), covering logic, proofs, sets, relations, functions, counting, and graph theory.
+- Hold office hours to support students with course concepts, assignments, and problem-solving strategies.
+- Collaborate with the instructor to support grading and course activities.
+
+---
+
+## Grader
+
+**Boise State University**  
+*Aug 2026 - Present | Boise, Idaho*
+
+- Grade assignments and provide detailed feedback for Energy for Society (ENGR 100) and Energy for Society Lab (ENGR 100L).
+- Evaluate student work according to course rubrics and grading standards, ensuring consistent and accurate assessment.
+- Collaborate with the instructor to address grading questions and support course activities.
 
 ---
 
 ## Software Engineering Intern
 
 **Idaho National Laboratory (INL)**  
-*May 2026 – Aug 2026 | Idaho Falls, Idaho*
+*May 2026 - Aug 2026 | Idaho Falls, Idaho*
 
 - Developed DeepLynx Nexus features using React, Next.js, TypeScript, and Tailwind CSS, including metadata enhancements, Spanish localization, and backend logic.
 - Tested organization management functionality across UI and REST APIs, validating CRUD workflows, input handling, and edge cases while documenting defects in Jira.
@@ -37,7 +49,7 @@ layout: page
 ## Math Tutor
 
 **Boise State University**  
-*Sep 2025 – May 2026 | Boise, Idaho*
+*Sep 2025 - May 2026 | Boise, Idaho*
 
 - Tutored undergraduate students in subjects ranging from college algebra through multivariable calculus.
 - Led one-on-one and group sessions, breaking down complex mathematical concepts into approachable explanations.
@@ -47,7 +59,7 @@ layout: page
 ## Gallery Attendant, Schmucker Art Gallery
 
 **Gettysburg College**  
-*Jan 2025 – May 2025 | Pennsylvania*
+*Jan 2025 - May 2025 | Gettysburg, Pennsylvania*
 
 - Ensured gallery integrity by monitoring environmental variables and applying procedural safeguards.
 - Collected and organized attendance data using SQL Server.
