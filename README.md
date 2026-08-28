@@ -8,10 +8,11 @@ This repository contains the source code for my personal portfolio website.
 
 ## 📌 About the Site
 My site showcases:
-- 👩‍💻 Projects
-- 📚 Research
-- 📄 Resume
-- ✉️ Contact information
+- Professional experience
+- Software engineering projects
+- Research
+- Resume
+- Contact information
 
 The site is built in Markdown and automatically deployed by GitHub Pages.
 

@@ -6,29 +6,34 @@ permalink: /
 
 <div style="text-align:center" markdown="1">
 
-<img src="./tassenimageee.jpg" alt="Tassen Raihan Trima" width="200" style="border-radius:50%; margin-bottom:12px">
+<img src="./image.png" alt="Tassen Raihan Trima" width="200" style="border-radius:50%; margin-bottom:12px">
 
 # Hi, I'm Tassen
 
-Sophomore CS student @ Boise State (Machine Learning emphasis).  
-I enjoy exploring web development, NLP, and data analysis as I grow my skills.
+Junior Computer Science student at Boise State University specializing in Machine Learning.
+
+I’m interested in software engineering, full-stack development, and machine learning, with experience building production software, real-time web applications, and AI-integrated systems.
 
 </div>
 
 ---
 
 ## Skills
-- **Languages/Tools:** Python, Java, SQL, HTML, React, Angular, Node.js, Git  
-- **Focus:** Web scraping, NLP, data analysis  
-- **Certs:** Web Scraping with Python; AI Workshop: Advanced Chatbot Development; Python Data Structures & Algorithms  
 
-## Hackathons & Orgs
-- Girls Who Hack  
-- Red Hat & Intel AI Hackathon  
-- WomenTech Network  
-- Girls Who Code  
-- Girls in Tech  
-- AnitaB.org  
+- **Languages:** Python, Java, C++, TypeScript, JavaScript, SQL, HTML, CSS
+- **Frameworks/Libraries:** React, Next.js, Vite, Express.js, Socket.IO, Tailwind CSS, DaisyUI, React Flow, Playwright, Pandas, Matplotlib, Prisma
+- **Tools:** Git, Docker, Jira, npm, Vercel, Render
+- **Concepts:** REST APIs, API Testing, Agile Development, Data Modeling, AI API Integration, Client-Server Architecture, Database Design, CI/CD
 
----
+## Experience Highlights
 
+- **Software Engineering Intern** — Idaho National Laboratory
+- **Teaching Assistant** — Boise State University
+- **AWS Student Builder Campus Leader** — NEXT GEN·TEAM
+
+## Hackathons & Organizations
+
+- WomenTech Network
+- Girls Who Code
+- Girls in Tech
+- AnitaB.org

@@ -3,9 +3,19 @@ title: Resume
 layout: page
 ---
 
-- **PDF:** [Download resume](./TASSEN%20RAIHAN%20TRIMA_resume.pdf)
+- **PDF:** [Download Resume](./tassen_Raihan_trima_Resume.pdf)
 
 ## Snapshot
-**Education:** B.S. CS (ML Emphasis), Boise State University — GPA 3.75 (May 2028)  
-**Experience:** Math Tutor (2025–), IT Web Developer (2024–25), IT Student Assistant (2021–23)  
-**Skills:** Python, Java, SQL, HTML, React, Angular, Node.js, Git; Web Scraping, NLP, Data Analysis
+
+**Education:** B.S. Computer Science, Machine Learning Emphasis — Boise State University  
+**Expected Graduation:** May 2028
+
+**Honors:** Dean's List — Highest Honors (Spring 2026); High Honors (Fall 2025)
+
+**Current Experience:** AWS Student Builder Campus Leader; Teaching Assistant at Boise State University
+
+**Software Engineering Experience:** Idaho National Laboratory
+
+**Languages:** Python, Java, C++, TypeScript, JavaScript, SQL, HTML, CSS
+
+**Technologies:** React, Next.js, Vite, Express.js, Socket.IO, PostgreSQL, Prisma, Docker, Playwright, Tailwind CSS
