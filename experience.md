@@ -3,16 +3,6 @@ title: Experience
 layout: page
 ---
 
-## AWS Student Builder Campus Leader
-
-**NEXT GEN·TEAM (Amazon Web Services Program)**  
-*Aug 2026 - Present | Boise, Idaho*
-
-- Deliver presentations, live demos, and campus outreach events introducing students to AWS Builder Center resources, cloud technologies, and educational opportunities.
-- Coordinate tabling, classroom outreach, and social media initiatives while tracking engagement and completing weekly program activity reports.
-
----
-
 ## Teaching Assistant
 
 **Boise State University**  
@@ -32,6 +22,16 @@ layout: page
 - Grade assignments and provide detailed feedback for Energy for Society (ENGR 100) and Energy for Society Lab (ENGR 100L).
 - Evaluate student work according to course rubrics and grading standards, ensuring consistent and accurate assessment.
 - Collaborate with the instructor to address grading questions and support course activities.
+
+---
+
+## AWS Student Builder Campus Leader
+
+**NEXT GEN·TEAM (Amazon Web Services Program)**  
+*Aug 2026 - Oct 2026 | Boise, Idaho*
+
+- Delivered presentations, live demos, and campus outreach events introducing students to AWS Builder Center resources, cloud technologies, and educational opportunities.
+- Coordinated tabling, classroom outreach, and social media initiatives while tracking engagement and completing weekly program activity reports.
 
 ---
 
