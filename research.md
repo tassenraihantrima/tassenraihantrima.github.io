@@ -3,8 +3,8 @@ title: Research
 layout: page
 ---
 
-**Undergraduate Researcher, MIND Lab (Dr. Xinyi Zhou), Boise State University**  
-Reproducing LLM memory methods (starting with SimpleMem), checking released code against the papers, and studying the safety of long-term memory in LLM agents (Oct 2026–Present).
+**Undergraduate Researcher, MIND Lab (Dr. Xinyi Zhou), Boise State University** | Oct 2026 – Present  
+My research focuses on memory mechanisms and evaluation of large language models. I received a Spring 2027 URSCA Scholarship to continue this research.
 
 **Work in Progress**
 
