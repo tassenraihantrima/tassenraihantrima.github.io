@@ -5,6 +5,8 @@ layout: page
 
 ## LineLock: Multiplayer Dots and Boxes Web Game
 
+*Jul 2026 - Aug 2026*
+
 A full-stack multiplayer implementation of Dots and Boxes with real-time gameplay, authentication, persistent statistics, reconnection handling, and server-controlled game state.
 
 **Stack:** React, TypeScript, Express.js, Socket.IO, Prisma, PostgreSQL
@@ -23,6 +25,8 @@ A full-stack multiplayer implementation of Dots and Boxes with real-time gamepla
 
 ## CharacterVault: Novel & Character Management System
 
+*Jun 2026 - Aug 2026*
+
 A full-stack application for managing novels, characters, relationships, and timelines with interactive visualizations and AI-assisted writing features.
 
 **Stack:** React, JavaScript, Vite, Express.js, React Flow, OpenAI API
@@ -33,6 +37,7 @@ A full-stack application for managing novels, characters, relationships, and tim
 - Interactive React Flow visualizations
 - AI-assisted writing functionality
 - Express backend with secure server-side API key handling
+- Shared with 10 authors for feedback, and added features they requested
 
 **Repo:** <https://github.com/tassenraihantrima/CharacterVault>
 

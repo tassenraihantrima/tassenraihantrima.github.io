@@ -8,7 +8,7 @@ permalink: /
 
 <img src="./image.png" alt="Tassen Raihan Trima" width="200" style="border-radius:50%; margin-bottom:12px">
 
-# Hi, I'm Tassen
+# Hi, I'm Trima
 
 Junior at Boise State University pursuing a B.S. in Computer Science with a Machine Learning emphasis.
 
@@ -31,9 +31,21 @@ I’m interested in software engineering, full-stack development, and machine le
 - **Teaching Assistant** - Boise State University
 - **AWS Student Builder Campus Leader** - NEXT GEN·TEAM
 
-## Hackathons & Organizations
+## Leadership
+
+- **President** - Bangladeshi Students Association, Boise State University (2026 - Present)
+- **Events and Fundraising Officer** - Bangladeshi Students Association (2025 - 2026)
+- **AWS Student Builder Campus Leader** - NEXT GEN·TEAM (Aug 2026 - Oct 2026)
+
+## Honors & Awards
+
+- **URSCA Scholarship** - Boise State University (Spring 2027)
+- **Global Distinction Scholarship** - Boise State University
+- **Summit Transfer Renewal Scholarship** - Boise State University
+- **Dean's List with Highest Honors** - Boise State University (Spring 2026)
+- **Dean's List with High Honors** - Boise State University (Fall 2025)
+
+## Organizations
 
 - WomenTech Network
-- Girls Who Code
-- Girls in Tech
-- AnitaB.org
+- Honors College, Boise State University

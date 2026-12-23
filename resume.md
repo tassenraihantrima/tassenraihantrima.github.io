@@ -10,9 +10,9 @@ layout: page
 **Education:** B.S. Computer Science, Machine Learning Emphasis - Boise State University  
 **Expected Graduation:** May 2028
 
-**Honors:** Dean's List - Highest Honors (Spring 2026); High Honors (Fall 2025)
+**Honors:** URSCA Scholarship (Spring 2027); Global Distinction Scholarship; Summit Transfer Renewal Scholarship; Dean's List - Highest Honors (Spring 2026); High Honors (Fall 2025)
 
-**Current Experience:** AWS Student Builder Campus Leader; Teaching Assistant at Boise State University
+**Current Experience:** Teaching Assistant and Grader at Boise State University; Undergraduate Researcher, MIND Lab
 
 **Software Engineering Experience:** Idaho National Laboratory
 

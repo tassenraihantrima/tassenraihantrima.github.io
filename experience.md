@@ -25,6 +25,24 @@ layout: page
 
 ---
 
+## President
+
+**Bangladeshi Students Association, Boise State University**  
+*2026 - Present | Boise, Idaho*
+
+- Lead the association and organized a welcome event for new students and a pre-exam game day.
+
+---
+
+## Events and Fundraising Officer
+
+**Bangladeshi Students Association, Boise State University**  
+*2025 - 2026 | Boise, Idaho*
+
+- Organized the Victory Day celebration for about 200 attendees, handling venues, setup, decorations, and fundraising.
+
+---
+
 ## AWS Student Builder Campus Leader
 
 **NEXT GEN·TEAM (Amazon Web Services Program)**  
