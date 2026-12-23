@@ -1,12 +1,12 @@
-# 🌐 Tassen Raihan Trima — Portfolio Website
+# Tassen Raihan Trima — Portfolio Website
 
 This repository contains the source code for my personal portfolio website.
 
-🔗 **Live site:** [https://tassenraihantrima.github.io](https://tassenraihantrima.github.io)
+ **Live site:** [https://tassenraihantrima.github.io](https://tassenraihantrima.github.io)
 
 ---
 
-## 📌 About the Site
+## About the Site
 My site showcases:
 - Professional experience
 - Software engineering projects
@@ -18,7 +18,7 @@ The site is built in Markdown and automatically deployed by GitHub Pages.
 
 ---
 
-## 🛠️ Tech Used
+## Tech Used
 - **GitHub Pages** (hosting)
 - **Jekyll** with the **Minima** theme
 - **Markdown** for content
@@ -26,7 +26,7 @@ The site is built in Markdown and automatically deployed by GitHub Pages.
 
 ---
 
-## 🚀 How to View Locally
+## How to View Locally
 If you’d like to run this site locally:
 ```bash
 git clone https://github.com/tassenraihantrima/tassenraihantrima.github.io
